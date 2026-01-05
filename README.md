@@ -21,10 +21,9 @@ A Chrome extension that helps job seekers save and track job applications direct
 5. Select the project folder
 
 ## Screenshots
-(Add screenshots here)
+<img width="458" height="374" alt="Screenshot 2026-01-05 205432" src="https://github.com/user-attachments/assets/78f0efa8-8bb8-400a-ab1a-ad484f75d4c5" />
+<img width="451" height="204" alt="Screenshot 2026-01-05 205341" src="https://github.com/user-attachments/assets/2ad769a3-ddfe-4897-ae8e-96d8bfda1cb6" />
 
-## Demo
-(Add demo video link here)
 
 ## Notes
 This extension uses only publicly accessible browser APIs and does not collect or transmit user data.
